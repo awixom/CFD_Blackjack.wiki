@@ -26,5 +26,5 @@ Participants should feel free to use the issue tracking feature on GitHub to ask
 
 ## Help with Base Code?
 
-If participants are interested in helping out with updates and improvements to the base code, they should please contact Andy Wixom (GitHub account: awixom) to request being added as a collaborator on the CFD_Blackjack repository. Any help is greatly appreciated!
+If participants are interested in helping out with updates and improvements to the base code, they should please contact Andy Wixom (andy.wixom@gmail.com) to request being added as a collaborator on the CFD_Blackjack repository. Any help is greatly appreciated!
 
