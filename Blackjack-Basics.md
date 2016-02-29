@@ -12,7 +12,7 @@ Players are initially dealt two cards and then are dealt additional cards upon r
 
 The game takes its name from a particular set of hands: *blackjacks*. These are all the two card hands that have a score of 21. Namely, a blackjack hand contains a single ten, jack, queen, or king, and a single ace. Blackjack hands beat all other hands, even if they have a value of 21. Additionally, blackjack wins pay out 1.5 times the player's bet.
 
-Other terms related to scoring are *push* and *bust*. A hand busts when its point value exceeds 21, and doing so will automatically lose, regardless of the dealer's hand. Pushing is when the player and dealer have hands with the same point total (neither with blackjacks or bust). When a push occurs, the player retains their initial bet.
+Other terms related to scoring are *push* and *bust*. A hand busts when its point value exceeds 21, and doing so will automatically lose, regardless of the dealer's hand. Pushing is when the player and dealer have hands with the same point total (neither with blackjack or bust). When a push occurs, the player retains their initial bet.
 
 Overall, the scoring system has the following structure.
 
