@@ -61,7 +61,7 @@ At the start of a round of play, the dealer is dealt one card face up and one ca
 2. The dealer must stand whenever their cards achieve a value greater than or equal to 17 and less than or equal to 21.
 3. Otherwise, the dealer must hit.
 
-Rule number 2 is known as the "S17" rule in blackjack literature and indicates that the dealer must stand even on a `soft 17' (when the dealer's hand includes an ace).
+Rule number 2 is known as the "S17" rule in blackjack literature and indicates that the dealer must stand even on a 'soft 17' (when the dealer's hand includes an ace).
 
 ## Basic Strategy and Advantage Play
 
