@@ -12,7 +12,7 @@ Each team is responsible for coding a virtual player for the blackjack game. Thi
             self.name = name
 
         def bet(self, current_funds, minimum_bet, maximum_bet):
-            return table_min
+            return minimum_bet
 
         def play(self, current_hand, current_table):
             return 'stand'
