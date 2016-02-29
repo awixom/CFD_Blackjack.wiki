@@ -1,6 +1,6 @@
 # Blackjack Basics
 
-For a full review of blackjack, Wikipedia has a very detailed page. A very short introduction is included here in the sake of completeness.
+For a full review of blackjack, Wikipedia (https://en.wikipedia.org/wiki/Blackjack) has a very detailed page. A very short introduction is included here in the sake of completeness.
 
 ## The Basic Idea
 
@@ -33,5 +33,7 @@ Overall, the scoring system has the following structure.
             else:
                 push
 
+## Player mechanics
 
+## Dealer Rules
             
