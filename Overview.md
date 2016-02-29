@@ -1,7 +1,5 @@
 # CFD Blackjack
 
-Welcome to the CFD_Blackjack wiki!
-
 This coding challenge was put together by the programming-minded graduate students Boston University (including CFD and other fields). The goal of this project is to practice collaborative Git version control and to learn Python for those who don't already know.
 
 ## The Challenge
